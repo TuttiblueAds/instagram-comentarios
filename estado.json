@@ -343,7 +343,8 @@
     "17919549090488873": "Thank you! We really hope you get to experience it one day, it's worth it 🤍",
     "18083805116570632": "Hi! It's @glass_resort in Rovaniemi 🤍 Prices vary a lot by season: from around €400 a night in low season up to about €2,000 over Christmas. You can book on their website.",
     "18136738016490652": "Breakfast is included, plus a private sauna, outdoor hot tub, kitchenette and a glass-ceiling loft for the Northern Lights 🤍",
-    "17918805042561751": "It really was, such a fun place to visit! Hope you get to go one day 🎅"
+    "17918805042561751": "It really was, such a fun place to visit! Hope you get to go one day 🎅",
+    "18079614725729635": "It really was a special one, thank you! Seeing Santa's village in person felt a bit unreal 🎅"
   },
   "ignorados": [
     "18654425488018565",
@@ -413,8 +414,8 @@
       "pend": false
     },
     "17890204917691627": {
-      "n": 29,
-      "pend": true
+      "n": 30,
+      "pend": false
     },
     "17936131992166746": {
       "n": 2,
@@ -425,15 +426,15 @@
       "pend": false
     },
     "18121493080796164": {
-      "n": 91,
+      "n": 93,
       "pend": false
     },
     "18039221801911932": {
-      "n": 68,
-      "pend": false
+      "n": 69,
+      "pend": true
     },
     "17921803647542247": {
-      "n": 9,
+      "n": 15,
       "pend": true
     }
   }
