@@ -344,7 +344,8 @@
     "18083805116570632": "Hi! It's @glass_resort in Rovaniemi 🤍 Prices vary a lot by season: from around €400 a night in low season up to about €2,000 over Christmas. You can book on their website.",
     "18136738016490652": "Breakfast is included, plus a private sauna, outdoor hot tub, kitchenette and a glass-ceiling loft for the Northern Lights 🤍",
     "17918805042561751": "It really was, such a fun place to visit! Hope you get to go one day 🎅",
-    "18079614725729635": "It really was a special one, thank you! Seeing Santa's village in person felt a bit unreal 🎅"
+    "18079614725729635": "It really was a special one, thank you! Seeing Santa's village in person felt a bit unreal 🎅",
+    "18355837450269038": "It really is a cozy way to enjoy winter, thank you! 🤍"
   },
   "ignorados": [
     "18654425488018565",
@@ -426,16 +427,16 @@
       "pend": false
     },
     "18121493080796164": {
-      "n": 93,
-      "pend": false
+      "n": 94,
+      "pend": true
     },
     "18039221801911932": {
-      "n": 70,
-      "pend": false
+      "n": 71,
+      "pend": true
     },
     "17921803647542247": {
-      "n": 16,
-      "pend": false
+      "n": 18,
+      "pend": true
     }
   }
 }
