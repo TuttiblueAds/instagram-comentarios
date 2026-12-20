@@ -1,0 +1,33 @@
+name: Latido (mantener activo)
+
+# GitHub desactiva las tareas programadas de un repositorio público tras 60 días sin cambios.
+# Este flujo hace un cambio mínimo dos veces al mes para que eso no pase nunca.
+
+on:
+  schedule:
+    - cron: "23 5 1,15 * *"   # días 1 y 15 de cada mes
+  workflow_dispatch:
+
+concurrency:
+  group: comentarios          # el mismo grupo que las respuestas: nunca chocan al guardar
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  latido:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Guardar latido
+        run: |
+          date -u +%FT%TZ > latido.txt
+          git config user.name "comentarios-bot"
+          git config user.email "comentarios-bot@users.noreply.github.com"
+          git add latido.txt
+          git commit -m "Latido $(date -u +%F)"
+          git pull --rebase
+          git push

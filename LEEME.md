@@ -9,3 +9,8 @@ Claves (nunca en el repositorio): Settings › Secrets and variables › Actions
 - Lanzarlo a mano: pestaña Actions › «Responder comentarios de Instagram» › Run workflow.
 - Pausarlo: Actions › el flujo › «…» › Disable workflow.
 - Cambiar el tono: editar `contexto.md`.
+
+## Otras tareas automáticas de este repositorio
+
+- **Vigilar webs** (`vigilar_webs.py`, `.github/workflows/vigilar-webs.yml`): cada 30 minutos comprueba tuttiblueads.com, viajaconchocolateynata.com, azuloweddings.com y tuttibluefilms.com. Si una no responde o su certificado SSL caduca en menos de 14 días, abre una *issue* (os llega un correo de GitHub); cuando vuelve, la cierra sola. Para añadir o quitar webs, editad la lista `WEBS`.
+- **Latido** (`.github/workflows/latido.yml`): los días 1 y 15 de cada mes guarda la fecha en `latido.txt`. Sirve para que GitHub no desactive las tareas programadas por llevar 60 días sin cambios.
