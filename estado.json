@@ -339,7 +339,8 @@
     "17950009815369963": "Bardzo dziękujemy, miło nam, że zdjęcia tak się Wam podobają! Laguna Humantay naprawdę zasługuje na wizytę 🤍",
     "18127105852953081": "Dziękujemy! Rzeczywiście czuć tam magię, zwłaszcza wieczorem pod szklanym dachem 🤍",
     "17971688450985113": "So glad you love it! It really was a dreamy place to wake up 🤍",
-    "18018959285763558": "It really was a special night, we're so happy you enjoyed it! 🤍"
+    "18018959285763558": "It really was a special night, we're so happy you enjoyed it! 🤍",
+    "17919549090488873": "Thank you! We really hope you get to experience it one day, it's worth it 🤍"
   },
   "ignorados": [
     "18654425488018565",
@@ -369,7 +370,7 @@
       "pend": false
     },
     "18115713479149071": {
-      "n": 77,
+      "n": 79,
       "pend": false
     },
     "18316819039304265": {
@@ -401,7 +402,7 @@
       "pend": false
     },
     "18174548020422087": {
-      "n": 49,
+      "n": 51,
       "pend": false
     },
     "18137606578665285": {
@@ -409,7 +410,7 @@
       "pend": false
     },
     "17890204917691627": {
-      "n": 26,
+      "n": 28,
       "pend": false
     },
     "17936131992166746": {
@@ -417,16 +418,16 @@
       "pend": false
     },
     "18205241188382686": {
-      "n": 35,
+      "n": 41,
       "pend": false
     },
     "18121493080796164": {
-      "n": 70,
-      "pend": false
+      "n": 79,
+      "pend": true
     },
     "18039221801911932": {
-      "n": 47,
-      "pend": false
+      "n": 57,
+      "pend": true
     }
   }
 }
