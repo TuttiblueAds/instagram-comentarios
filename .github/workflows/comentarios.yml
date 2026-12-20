@@ -1,0 +1,47 @@
+name: Responder comentarios de Instagram
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # cada 5 minutos (GitHub a veces lo retrasa unos minutos)
+  workflow_dispatch:         # botón «Run workflow» para lanzarlo a mano, también desde el móvil
+
+concurrency:
+  group: comentarios
+  cancel-in-progress: false
+
+permissions:
+  contents: write            # para guardar estado.json en el repositorio
+
+jobs:
+  responder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Responder comentarios
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IG_USER_ID: "17841457194904267"
+          MODELO: "claude-sonnet-5-5"
+          PUBLICACIONES: "15"
+          DIAS_MAX: "30"
+          IG_API_VERSION: "v25.0"
+          ESPERA_MIN_MINUTOS: "1.5"
+          ESPERA_MAX_MINUTOS: "7"
+          MAX_POR_PASADA_AUTO: "3"
+          RESPALDO_MINUTOS: "0"   # la nube es ahora la principal
+        run: python3 responder_comentarios.py auto
+
+      - name: Guardar estado
+        if: always()
+        run: |
+          git config user.name "comentarios-bot"
+          git config user.email "comentarios-bot@users.noreply.github.com"
+          git add estado.json borradores.csv 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Estado $(date -u +%FT%TZ)" && git push)
