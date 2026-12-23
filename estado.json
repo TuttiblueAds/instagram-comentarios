@@ -351,7 +351,10 @@
     "17926329567512690": "It really was a magical place, Christmas all year round there. Thanks for stopping by! 🎅",
     "17984621300915634": "We wish you were here too! Madrid is so pretty with all the Christmas lights 🎄",
     "18125828878989859": "Merry Christmas to you too! Hope it's a lovely one 🎄",
-    "18019635074995597": "It really was a special visit, we hope you get to go one day! 🎅"
+    "18019635074995597": "It really was a special visit, we hope you get to go one day! 🎅",
+    "18125002898095144": "Thank you so much, we're really happy you liked it! 🤍",
+    "18184225003447702": "It really is, Madrid in December is such a vibe. Hope you get to see it in person! ✨",
+    "18124086244969424": "Merry Christmas to you too! Hope you have a lovely time with your people 🎄"
   },
   "ignorados": [
     "18654425488018565",
@@ -445,11 +448,11 @@
       "pend": false
     },
     "18133375682512439": {
-      "n": 17,
-      "pend": false
+      "n": 18,
+      "pend": true
     },
     "18357508708270621": {
-      "n": 2,
+      "n": 6,
       "pend": true
     }
   }
