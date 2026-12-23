@@ -355,7 +355,8 @@
     "18125002898095144": "Thank you so much, we're really happy you liked it! 🤍",
     "18184225003447702": "It really is, Madrid in December is such a vibe. Hope you get to see it in person! ✨",
     "18124086244969424": "Merry Christmas to you too! Hope you have a lovely time with your people 🎄",
-    "18003332700024927": "Jajá, la verdad es que sí, pero nos tocó a nosotros conocerle 🎅 Fue un momento muy bonito"
+    "18003332700024927": "Jajá, la verdad es que sí, pero nos tocó a nosotros conocerle 🎅 Fue un momento muy bonito",
+    "17908282899676554": "Coincidimos, Madrid en diciembre tiene algo especial. Nos alegra que te guste tanto la ruta 🤍"
   },
   "ignorados": [
     "18654425488018565",
@@ -449,8 +450,8 @@
       "pend": false
     },
     "18133375682512439": {
-      "n": 19,
-      "pend": false
+      "n": 20,
+      "pend": true
     },
     "18357508708270621": {
       "n": 11,
