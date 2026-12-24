@@ -358,7 +358,8 @@
     "18003332700024927": "Jajá, la verdad es que sí, pero nos tocó a nosotros conocerle 🎅 Fue un momento muy bonito",
     "17908282899676554": "Coincidimos, Madrid en diciembre tiene algo especial. Nos alegra que te guste tanto la ruta 🤍",
     "18139297573588338": "Nos alegra mucho que te guste, es una ruta que se disfruta un montón de noche 🤍",
-    "17997302871089934": "Fue un momento muy bonito, y verle en persona impresiona hasta a los mayores 🎅"
+    "17997302871089934": "Fue un momento muy bonito, y verle en persona impresiona hasta a los mayores 🎅",
+    "18675222787035585": "Those are great wishes, we hope Santa delivers all three this year! 🎅"
   },
   "ignorados": [
     "18654425488018565",
@@ -456,8 +457,8 @@
       "pend": false
     },
     "18357508708270621": {
-      "n": 13,
-      "pend": false
+      "n": 14,
+      "pend": true
     }
   }
 }
