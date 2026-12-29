@@ -362,7 +362,8 @@
     "18675222787035585": "Those are great wishes, we hope Santa delivers all three this year! 🎅",
     "18032520980866781": "Aw, that's so lovely to hear! We hope she enjoys it, it really is a magical place for kids 🎅",
     "18423063736080683": "🎅🤍🙌",
-    "17926266981523972": "Thank you, so glad you like it! Madrid at Christmas is hard to resist 🤍"
+    "17926266981523972": "Thank you, so glad you like it! Madrid at Christmas is hard to resist 🤍",
+    "18034966868691206": "Nos alegra un montón que te guste, es un sitio que impresiona de verdad. Ojalá puedas ir 🎄"
   },
   "ignorados": [
     "18654425488018565",
@@ -473,8 +474,8 @@
       "pend": false
     },
     "18101705174678943": {
-      "n": 8,
-      "pend": false
+      "n": 9,
+      "pend": true
     }
   }
 }
