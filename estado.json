@@ -365,7 +365,8 @@
     "17926266981523972": "Thank you, so glad you like it! Madrid at Christmas is hard to resist 🤍",
     "18034966868691206": "Nos alegra un montón que te guste, es un sitio que impresiona de verdad. Ojalá puedas ir 🎄",
     "17981254881174086": "Thank you, it was such a fun evening! Glad you like it 🤍",
-    "18187884907433179": "Nos alegra mucho que te guste, Madrid en diciembre se lo pone fácil 🎄"
+    "18187884907433179": "Nos alegra mucho que te guste, Madrid en diciembre se lo pone fácil 🎄",
+    "18008862153040775": "¡Nos alegra un montón que te guste! Nosotros nos quedamos sin palabras cuando lo vimos 🤍"
   },
   "ignorados": [
     "18654425488018565",
@@ -460,8 +461,8 @@
       "pend": false
     },
     "18133375682512439": {
-      "n": 38,
-      "pend": true
+      "n": 39,
+      "pend": false
     },
     "18357508708270621": {
       "n": 21,
@@ -476,8 +477,8 @@
       "pend": false
     },
     "18101705174678943": {
-      "n": 12,
-      "pend": false
+      "n": 13,
+      "pend": true
     }
   }
 }
