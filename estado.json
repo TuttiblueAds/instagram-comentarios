@@ -378,7 +378,8 @@
     "17958582054046993": "Thank you, we're so happy you liked it! It was a fun one to put together 🤍",
     "18106554491420831": "¡Feliz 2027, Elena! Qué ilusión que sigas por aquí, un abrazo grande 🤍",
     "18206872036377811": "Qué bonito leerte, de verdad. Nos encanta poder enseñaros todos estos rincones 🫶🏻",
-    "18105649004560360": "Thank you so much, we're really happy you liked our year recap! 🤍"
+    "18105649004560360": "Thank you so much, we're really happy you liked our year recap! 🤍",
+    "18115658003284846": "Nos alegra un montón que te guste. ¡Feliz 2027 para ti también! 🤍"
   },
   "ignorados": [
     "18654425488018565",
@@ -493,8 +494,8 @@
       "pend": false
     },
     "18096604841237539": {
-      "n": 8,
-      "pend": false
+      "n": 11,
+      "pend": true
     }
   }
 }
