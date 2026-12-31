@@ -372,7 +372,9 @@
     "18115341142907101": "So happy it gave you that feeling! The dragons and butterfly tunnels were our favorite part 🎄",
     "18146598640635166": "So happy you like it, thanks for stopping by! 🤍",
     "18117422858628065": "🥰✨🎄",
-    "18104644244092664": "Thank you so much! It really felt like walking through a Christmas dream, we're so glad it comes across 🎄"
+    "18104644244092664": "Thank you so much! It really felt like walking through a Christmas dream, we're so glad it comes across 🎄",
+    "17962847985318304": "Qué bien que te haya gustado, en Nochebuena Zaragoza se pone preciosa. Nos alegra que la decoración te encantara 🎄",
+    "18125099825612653": "Nos alegra mucho que te guste, es un sitio que impresiona de verdad. Los dragones gigantes nos dejaron sin palabras 🐉"
   },
   "ignorados": [
     "18654425488018565",
@@ -479,12 +481,12 @@
       "pend": false
     },
     "18083996363737401": {
-      "n": 22,
-      "pend": false
+      "n": 23,
+      "pend": true
     },
     "18101705174678943": {
-      "n": 22,
-      "pend": false
+      "n": 23,
+      "pend": true
     }
   }
 }
