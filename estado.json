@@ -379,7 +379,8 @@
     "18106554491420831": "¡Feliz 2027, Elena! Qué ilusión que sigas por aquí, un abrazo grande 🤍",
     "18206872036377811": "Qué bonito leerte, de verdad. Nos encanta poder enseñaros todos estos rincones 🫶🏻",
     "18105649004560360": "Thank you so much, we're really happy you liked our year recap! 🤍",
-    "18115658003284846": "Nos alegra un montón que te guste. ¡Feliz 2027 para ti también! 🤍"
+    "18115658003284846": "Nos alegra un montón que te guste. ¡Feliz 2027 para ti también! 🤍",
+    "18135854746833685": "It really is! The dragons and the ice sculptures were our favorites, and it's open until January 10 😍"
   },
   "ignorados": [
     "18654425488018565",
@@ -490,8 +491,8 @@
       "pend": false
     },
     "18101705174678943": {
-      "n": 27,
-      "pend": false
+      "n": 28,
+      "pend": true
     },
     "18096604841237539": {
       "n": 13,
