@@ -381,7 +381,9 @@
     "18105649004560360": "Thank you so much, we're really happy you liked our year recap! 🤍",
     "18115658003284846": "Nos alegra un montón que te guste. ¡Feliz 2027 para ti también! 🤍",
     "18135854746833685": "It really is! The dragons and the ice sculptures were our favorites, and it's open until January 10 😍",
-    "17959644843347990": "Nos alegra que coincidamos, la tienda de Loewe nos conquistó a nosotros también. ¿Se nos ha quedado alguna en el tintero? 🎄"
+    "17959644843347990": "Nos alegra que coincidamos, la tienda de Loewe nos conquistó a nosotros también. ¿Se nos ha quedado alguna en el tintero? 🎄",
+    "18123551672014495": "Thank you so much, we're really happy you liked it! 😍",
+    "17929182060221976": "Happy new year to you too! Glad you enjoyed the videos 🎄"
   },
   "ignorados": [
     "18654425488018565",
@@ -496,12 +498,12 @@
       "pend": false
     },
     "18096604841237539": {
-      "n": 13,
-      "pend": false
+      "n": 14,
+      "pend": true
     },
     "18119551357876294": {
-      "n": 6,
-      "pend": false
+      "n": 7,
+      "pend": true
     }
   }
 }
